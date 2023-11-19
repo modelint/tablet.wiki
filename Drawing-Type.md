@@ -10,4 +10,4 @@ Multiple Drawing Types might be layered on a Tablet. This makes it possible to c
 #### Name
 A name indicating the purpose and size (if there is more than one) of a drawing’s style requirements. Examples could be `xUML class diagram` or `xUML class diagram large` or `OS Engineer Frame D` and so on.
 
-**Type**: Drawing Type Name based on Name system type
+**Type**: Drawing Type Name, based on Name
