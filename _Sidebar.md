@@ -1,4 +1,4 @@
-### [[How to use Tablet]]
+### How to use Tablet
 
 (to be added)
 
