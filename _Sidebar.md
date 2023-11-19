@@ -22,5 +22,12 @@ _mint.tablet.td.1 / Leon Starr / Version 0.4.0_
 + [[Text Element]]
 
 ##### Relationship descriptions
-+ [[R900]]
-+ [[R901]]
++ [[R1]]
++ [[R2]]
++ [[R3]]
++ [[R4]]
++ [[R5]]
++ [[R13]]
++ [[R15]]
++ [[R19]]
++ [[OR20]]
