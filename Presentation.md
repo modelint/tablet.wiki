@@ -6,6 +6,6 @@ A set of compatible visual styles including fonts, colors, border widths and so 
 ### Attributes
 
 #### Name
-A name describing the overall appearance and purpose of the Presentation such as ‘diagnostic connectors’ or ‘normal’ or ‘color coded states’.
+A name describing the overall appearance and purpose of the Presentation such as `diagnostic connectors` or `normal` or `color coded states`.
 
 **Type**: Presentation Name, based on Name
