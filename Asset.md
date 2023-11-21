@@ -7,18 +7,12 @@ Any given Drawing Type specifies the kinds of text or graphical Elements that mi
 ### Attributes
 
 #### Asset Name
-This is a singleton, so any value is fine.
+A name that describes the usage or purpose of the Asset such as `class name compartment` (shape) or `state name` (text).
 
-Type: Asset Name, based on Name
+**Type:** Asset Name, based on Name
 
-#### Presentation
-Same as **Presentation.Name**
+#### Form
+An asset can be either a text or shape Asset.
 
-#### Drawing type
-Same as **Drawing Type.Name**
-
-#### Size
-The extent of a rectangular drawing area expressed in points.
-
-Type: Rect Size
+**Type:** Text_Shape, enumeration of [ text | shape ]
 
